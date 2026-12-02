@@ -1,13 +1,13 @@
-package com.adun.refresh.autorefresh;
+package com.adun.refresh.example;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BootAutoRefreshConfigApplication {
+public class BootAutoRefreshConfigExampleApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(BootAutoRefreshConfigApplication.class, args);
+        SpringApplication.run(BootAutoRefreshConfigExampleApplication.class, args);
     }
 
 }
