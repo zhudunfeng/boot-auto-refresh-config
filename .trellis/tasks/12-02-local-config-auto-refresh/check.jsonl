@@ -1,0 +1,4 @@
+{"file": ".agents/skills/trellis-finish-work/SKILL.md", "reason": "Finish work checklist"}
+{"file": ".agents/skills/trellis-check/SKILL.md", "reason": "Code quality check spec"}
+{"file": "AGENTS.md", "reason": "核查用户项目约定"}
+{"file": ".trellis/tasks/12-02-local-config-auto-refresh/research/local-config-design.md", "reason": "核验配置优先级、失败恢复和刷新边界"}

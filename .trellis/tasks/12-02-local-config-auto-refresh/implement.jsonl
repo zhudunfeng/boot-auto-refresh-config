@@ -1,0 +1,4 @@
+{"file": ".trellis/workflow.md", "reason": "Project workflow and conventions"}
+{"file": ".trellis/spec/backend/index.md", "reason": "Backend development guide"}
+{"file": "AGENTS.md", "reason": "遵循中文注释、日志、错误码和测试清理要求"}
+{"file": ".trellis/tasks/12-02-local-config-auto-refresh/research/local-config-design.md", "reason": "配置重载与资源映射已核实契约"}
